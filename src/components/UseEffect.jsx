@@ -16,12 +16,13 @@ import { useEffect, useState } from "react";
 
 export const UseEffect = () => {
   const [count, setCount] = useState(0);
+  const [name, setName] = useState("codegorrilla");
 
   useEffect(() => {
     setTimeout(() => {
       setCount((count) => count + 1);
     }, 2000);
-  }, [count]);
+  }, [count, name]);
   return (
     <>
       <h1>I've rendered {count} times!</h1>
