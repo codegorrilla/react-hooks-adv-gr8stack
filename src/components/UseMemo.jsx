@@ -2,9 +2,9 @@
   /*
     The React useMemo hook returns a memoized value (It's like caching a value so that it doesn't need to be recalculated.)
     The useMemo hook only runs when one of its dependencies gets updated.
-    This can imporve performance of the application. There is one more hook in React to improve performance, that is useCallBack hook.
+    This can improve performance of the application. There is one more hook in React to improve performance, that is useCallBack hook.
 
-    The useMemo and useCallback hook are similar , the main difference is useMemo hook retunrs a memoized value and useCallBack hook returns a memoized function.
+    The useMemo and useCallback hooks are similar , the main difference is useMemo hook returns a memoized value and useCallBack hook returns a memoized function.
     */
 }
 
