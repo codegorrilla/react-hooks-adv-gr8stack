@@ -1,11 +1,9 @@
-import Profile from "./components/Profile";
-import Footer from "./components/Footer";
+import UseReducer from "./components/UseReducer";
 
 const App = () => {
   return (
     <>
-      <Profile />
-      <Footer />
+      <UseReducer />
     </>
   );
 };
