@@ -1,9 +1,9 @@
-import UseReducer from "./components/UseReducer";
+import UseLayoutEffect from "./components/UseLayoutEffect";
 
 const App = () => {
   return (
     <>
-      <UseReducer />
+      <UseLayoutEffect />
     </>
   );
 };
