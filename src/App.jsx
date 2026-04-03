@@ -1,9 +1,9 @@
-import UseLayoutEffect from "./components/UseLayoutEffect";
+import CustomHook from "./components/CustomHook";
 
 const App = () => {
   return (
     <>
-      <UseLayoutEffect />
+      <CustomHook />
     </>
   );
 };
